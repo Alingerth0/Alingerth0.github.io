@@ -238,6 +238,22 @@
       "version": "v20220921",
       "activo": true,
       "autoactiva": true
+    },
+    {
+      "rif": "J507970345",
+      "caja": "1",
+      "code": "da4e0da5",
+      "version": "v20220921",
+      "activo": true,
+      "autoactiva": true
+    },
+    {
+      "rif": "J507970345",
+      "caja": "2",
+      "code": "da4e0da5",
+      "version": "v20220921",
+      "activo": true,
+      "autoactiva": true
     }
   ]
 }

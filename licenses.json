@@ -254,6 +254,22 @@
       "version": "v20220921",
       "activo": true,
       "autoactiva": true
+    },
+    {
+      "rif": "V15700103",
+      "caja": "1",
+      "code": "4fa9971c",
+      "version": "v20220921",
+      "activo": true,
+      "autoactiva": true
+    },
+    {
+      "rif": "V15700103",
+      "caja": "2",
+      "code": "4fa9971c",
+      "version": "v20220921",
+      "activo": true,
+      "autoactiva": true
     }
   ]
 }

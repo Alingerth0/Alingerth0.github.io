@@ -270,6 +270,46 @@
       "version": "v20220921",
       "activo": true,
       "autoactiva": true
+    },
+    {
+      "rif": "J504188107",
+      "caja": "1",
+      "code": "ac44d043",
+      "version": "v20220921",
+      "activo": true,
+      "autoactiva": true
+    },
+    {
+      "rif": "J504188107",
+      "caja": "2",
+      "code": "ac44d043",
+      "version": "v20220921",
+      "activo": true,
+      "autoactiva": true
+    },
+    {
+      "rif": "J504188107",
+      "caja": "3",
+      "code": "ac44d043",
+      "version": "v20220921",
+      "activo": true,
+      "autoactiva": true
+    },
+    {
+      "rif": "J504188107",
+      "caja": "4",
+      "code": "ac44d043",
+      "version": "v20220921",
+      "activo": true,
+      "autoactiva": true
+    },
+    {
+      "rif": "J504188107",
+      "caja": "5",
+      "code": "ac44d043",
+      "version": "v20220921",
+      "activo": true,
+      "autoactiva": true
     }
   ]
 }

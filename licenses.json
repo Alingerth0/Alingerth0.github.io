@@ -310,6 +310,14 @@
       "version": "v20220921",
       "activo": true,
       "autoactiva": true
+    },
+    {
+      "rif": "J504475327",
+      "caja": "1",
+      "code": "8bb2e5e9",
+      "version": "v20220921",
+      "activo": true,
+      "autoactiva": true
     }
   ]
 }

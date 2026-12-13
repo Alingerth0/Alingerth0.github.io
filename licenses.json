@@ -318,6 +318,22 @@
       "version": "v20220921",
       "activo": true,
       "autoactiva": true
+    },
+    {
+      "rif": "J412542869",
+      "caja": "1",
+      "code": "dcaef706",
+      "version": "v20220921",
+      "activo": true,
+      "autoactiva": true
+    },
+    {
+      "rif": "J412542869",
+      "caja": "2",
+      "code": "dcaef706",
+      "version": "v20220921",
+      "activo": true,
+      "autoactiva": true
     }
   ]
 }
